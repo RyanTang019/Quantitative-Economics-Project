@@ -27,7 +27,24 @@ Empirical analysis of demand elasticity in Singapore's Certificate of Entitlemen
 
 ---
 
-### 2. [Firm-Level Risk Analysis via NLP](./02-Firm-Level-Risk-NLP/)
+### 2. [Markov Chains & OLS Regression Analysis](./02-Markov-Chains-OLS-Regression/)
+**Stochastic Processes | Econometrics | Monte Carlo Simulation**
+
+Econometric modeling combining multiple OLS regression and Markov chain analysis of labor market dynamics.
+
+**Key Highlights:**
+- OLS regression using matrix algebra (β̂ = (X'X)⁻¹X'y)
+- Markov chain modeling with **250,000 simulated paths**
+- Stationary distribution calculation (analytical + simulation)
+- Integration with `quantecon` library for professional-grade analysis
+
+**Methods:** Matrix OLS, Markov chains, Monte Carlo simulation, eigenvalue decomposition
+
+**Tools:** `numpy`, `quantecon`, `matplotlib`
+
+---
+
+### 3. [Firm-Level Risk Analysis via NLP](./03-Firm-Level-Risk-NLP/)
 **Natural Language Processing | Text Mining | Financial Analysis**
 
 Text analysis of earnings call transcripts to measure firm-level risk exposure using dictionary-based sentiment scoring.
@@ -42,7 +59,24 @@ Text analysis of earnings call transcripts to measure firm-level risk exposure u
 
 ---
 
-### 3. [Macroeconomic Trend Decomposition](./03-Macroeconomic-Modeling/)
+### 4. [Production Functions & Object-Oriented Programming](./04-Production-Functions-OOP/)
+**Microeconomics | OOP Design | 3D Visualization**
+
+Implementation of Cobb-Douglas production functions using object-oriented design patterns, NumPy matrix operations, and advanced 3D visualization.
+
+**Key Features:**
+- Production function encapsulation in Python class
+- NumPy vectorization for computational efficiency
+- 3D surface plots with matplotlib
+- Returns to scale analysis
+
+**Methods:** OOP design, matrix operations, 3D plotting, production theory
+
+**Tools:** `numpy`, `matplotlib` (mpl_toolkits.mplot3d)
+
+---
+
+### 5. [Macroeconomic Trend Decomposition](./05-Macroeconomic-Modeling/)
 **Business Cycle Analysis | HP Filtering | Growth Modeling**
 
 Decomposition of Singapore's GDP, consumption, and investment into trend and cyclical components using Hodrick-Prescott filtering.
@@ -60,12 +94,14 @@ Decomposition of Singapore's GDP, consumption, and investment into trend and cyc
 
 | Category | Skills |
 |----------|--------|
-| **Econometric Methods** | OLS regression, time-series analysis, stationarity testing (ADF), diagnostics (VIF, Durbin-Watson, ACF) |
+| **Econometric Methods** | OLS regression (matrix algebra), time-series analysis, stationarity testing (ADF), diagnostics (VIF, Durbin-Watson, ACF) |
+| **Stochastic Processes** | Markov chains, transition matrices, stationary distributions, Monte Carlo simulation (250k+ paths) |
 | **Data Analysis** | Panel data handling, time-series decomposition, HP filtering, differencing, log transformations |
-| **Programming** | Python (pandas, numpy, statsmodels), Jupyter notebooks, reproducible research |
+| **Programming** | Python (pandas, numpy, statsmodels, quantecon), Object-Oriented Programming, Jupyter notebooks, reproducible research |
 | **NLP & Text Mining** | Tokenization, regex, dictionary-based sentiment analysis, text preprocessing |
-| **Visualization** | matplotlib, seaborn, correlation heatmaps, time-series plots, residual diagnostics |
-| **Domain Knowledge** | Microeconomics (demand elasticity), macroeconomics (business cycles), financial analysis, policy evaluation |
+| **Numerical Computing** | NumPy vectorization, matrix operations, eigenvalue decomposition, computational efficiency optimization |
+| **Visualization** | matplotlib (2D/3D), seaborn, correlation heatmaps, time-series plots, residual diagnostics, 3D surface plots |
+| **Domain Knowledge** | Microeconomics (demand elasticity, production theory), macroeconomics (business cycles, labor markets), financial analysis, policy evaluation |
 
 ---
 
@@ -99,7 +135,7 @@ Topics covered:
 
 ### Prerequisites
 ```bash
-pip install pandas numpy matplotlib seaborn statsmodels jupyter nltk
+pip install pandas numpy matplotlib seaborn statsmodels jupyter nltk quantecon
 ```
 
 ### Running the Notebooks
